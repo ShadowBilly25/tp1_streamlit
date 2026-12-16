@@ -20,7 +20,7 @@ Application Streamlit utilisant le jeu de données **MovieLens 100k** et un syst
 Depuis PowerShell ou l'Invite de commandes, placer-vous dans le dossier du projet :
 
 ```powershell
-cd C:\Users\HP\Desktop\PROJETS\tp1_streamlit
+cd tp1_streamlit
 ```
 
 Créer et activer un environnement virtuel :
@@ -105,7 +105,7 @@ Utiliser `python -m streamlit` au lieu de `streamlit`, ou vérifier que l'enviro
 Exécuter l'application depuis la racine du projet afin que le chemin `ml-100k` soit correct :
 
 ```powershell
-cd C:\Users\HP\Desktop\PROJETS\tp1_streamlit
+cd tp1_streamlit
 python -m streamlit run TP1_app.py
 ```
 
